@@ -6,8 +6,19 @@ Userscripts for browser automation and analysis.
 
 | Script | Description |
 |--------|-------------|
-| [ollama-cloud-const-analyzer.js](./ollama-cloud-const-analyzer.js) | Adds cost, intelligence, and combined value analysis to the Ollama settings usage page with weekly and long-term tracking. |
+| [ollama-cloud-usage-cost-analyzer.user.js](./ollama-cloud-usage-cost-analyzer.user.js) | Adds cost, intelligence, and combined value analysis to the Ollama settings usage page with weekly and long-term tracking. |
 
-## Usage
+## Installation (Tampermonkey)
 
-Install a userscript manager like [Violentmonkey](https://violentmonkey.github.io/) or [Tampermonkey](https://www.tampermonkey.net/), then open the `.js` file and click Install.
+1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
+2. Click the raw script link:
+   [ollama-cloud-usage-cost-analyzer.user.js](https://raw.githubusercontent.com/joshua-lehmann/browser-scripts/main/ollama-cloud-usage-cost-analyzer.user.js)
+3. Tampermonkey will detect the userscript — click **Install**.
+4. Visit [https://ollama.com/settings](https://ollama.com/settings) to use it.
+
+## Updating
+
+- New versions are published to this repo.
+- Tampermonkey checks for updates automatically (via `@updateURL`).
+- Manual check: Tampermonkey Dashboard → Utilities → Check for userscript updates.
+- To trigger an update, bump `@version` in the script header and push to `main`.

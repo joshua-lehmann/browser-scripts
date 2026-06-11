@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Ollama Cloud Usage Cost Analyzer
-// @namespace    https://ollama.com/
-// @version      2.2.0
-// @description  Adds cost, intelligence, and combined value analysis to the Ollama settings usage page.
+// @namespace    https://github.com/joshua-lehmann/browser-scripts
+// @version      2.3.0
+// @description  Adds cost, intelligence, and combined value analysis to the Ollama settings usage page with weekly and long-term tracking.
 // @author       Joshua
 // @match        https://ollama.com/settings*
 // @grant        none
 // @run-at       document-idle
+// @downloadURL https://raw.githubusercontent.com/joshua-lehmann/browser-scripts/main/ollama-cloud-usage-cost-analyzer.user.js
+// @updateURL https://raw.githubusercontent.com/joshua-lehmann/browser-scripts/main/ollama-cloud-usage-cost-analyzer.user.js
 // ==/UserScript==
 
 (function () {
@@ -1122,7 +1124,7 @@
       pageUrl: window.location.href,
       script: {
         id: SCRIPT_ID,
-        version: "2.2.0",
+        version: "2.3.0",
       },
       settings: {
         rankingMode,
@@ -1601,7 +1603,7 @@
       }
       downloadJson({
         exportedAt: new Date().toISOString(),
-        script: { id: SCRIPT_ID, version: "2.2.0" },
+        script: { id: SCRIPT_ID, version: "2.3.0" },
         snapshotCount: snapshots.length,
         maxSnapshots: getMaxSnapshots(),
         snapshots,
